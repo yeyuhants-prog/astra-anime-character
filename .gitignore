@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.blend
+*.blend[0-9]*
+*.blend@
+.DS_Store
+Thumbs.db
+/build/
+/AstraCheck*/
+/AstraStudy*/

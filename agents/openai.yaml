@@ -1,0 +1,4 @@
+interface:
+  display_name: "Astra · 二次元角色建模与精修"
+  short_description: "先取得并读回可信参考，再在 Blender 制作角色、修形并做多角度实拍"
+  default_prompt: "使用 $astra-anime-character 完成角色制作或精修。先核对我给的图和已认可的局部，缺少决定造型的依据时主动和我选图、找图或生成候选。参考可用后自行操作 Blender，保留源版，用实际多角度和动作帧筛掉失败尝试，再交付工程与对照。"
